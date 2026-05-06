@@ -21,6 +21,7 @@ Using MySQL, a set of business-focused queries are executed to answer key analyt
 Finally, the processed data is connected to Power BI to create an interactive dashboard. The dashboard visualizes key metrics and insights, making it easier for stakeholders to explore the data and make informed, data-driven decisions.
 ## Dashboard
 <img width="1072" height="678" alt="Dashboard" src="https://github.com/user-attachments/assets/6a8bb75b-c224-4e02-912c-753d55d4c195" />
+
 ## Conclusion
 This project demonstrates how customer shopping data can be transformed into meaningful business insights. It highlights key patterns in customer behavior, spending habits, and product performance, along with the impact of discounts and subscriptions on revenue.
 The analysis shows the importance of customer segmentation and data-driven strategies in improving decision-making, enhancing customer retention, and driving overall business growth.
